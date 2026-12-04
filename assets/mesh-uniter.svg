@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b2230"/>
+      <stop offset="100%" stop-color="#11161f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#3fb950"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#bg)" stroke="#303b4e" stroke-width="3"/>
+  <!-- 3D wireframe cube/mesh uniting into solid -->
+  <polygon points="64,22 102,43 64,64 26,43" fill="#2a3950" stroke="url(#accent)" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="26,43 64,64 64,106 26,85" fill="#1e2a3c" stroke="#58a6ff" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="102,43 64,64 64,106 102,85" fill="#233247" stroke="#3fb950" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="64" cy="64" r="6" fill="#3fb950"/>
+  <circle cx="64" cy="22" r="4" fill="#58a6ff"/>
+  <circle cx="26" cy="43" r="4" fill="#58a6ff"/>
+  <circle cx="102" cy="43" r="4" fill="#3fb950"/>
+  <circle cx="64" cy="106" r="4" fill="#3fb950"/>
+</svg>
